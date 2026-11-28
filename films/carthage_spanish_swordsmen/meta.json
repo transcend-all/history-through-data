@@ -1,0 +1,27 @@
+{
+ "slug": "the-spanish-sword",
+ "title": {
+  "en": "The Spanish Sword"
+ },
+ "subtitle": {
+  "en": "Iberian swordsmen, Hannibal and Rome, 237–146 BC"
+ },
+ "start": -237,
+ "end": -146,
+ "app_subtitle": "Iberian and Celtiberian swordsmen, Hannibal and Rome, 237 – 146 BC",
+ "sources": [
+  "Polybius, The Histories, books 2, 3, 6, 10, 11 and 35 (and the fragment on the Spanish sword in the Suda)",
+  "Livy, History of Rome, books 21–30 and 31–41",
+  "Appian, The Wars in Spain (Iberike)",
+  "Diodorus Siculus, Library of History, books 5 and 25",
+  "Fernando Quesada Sanz, Armas de la antigua Iberia: de Tartessos a Numancia (2010) and El armamento ibérico (1997)",
+  "Fernando Quesada Sanz, 'Gladius hispaniensis: an archaeological view from Iberia', Journal of Roman Military Equipment Studies 8 (1997)",
+  "Janka Istenič and the National Museum of Slovenia, studies of the Roman Republican weapons from Šmihel pod Nanosom",
+  "M. C. Bishop and J. C. N. Coulston, Roman Military Equipment from the Punic Wars to the Fall of Rome (2006)",
+  "John S. Richardson, Hispaniae: Spain and the Development of Roman Imperialism, 218–82 BC (1986)",
+  "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (1991)",
+  "Dexter Hoyos, Hannibal's Dynasty: Power and Politics in the Western Mediterranean, 247–183 BC (2003)",
+  "Museo Arqueológico Nacional, Madrid: collections of Iberian and Celtiberian arms"
+ ],
+ "links": {}
+}
