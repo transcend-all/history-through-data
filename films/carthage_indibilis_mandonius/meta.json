@@ -1,0 +1,24 @@
+{
+ "slug": "between-two-empires",
+ "title": {
+  "en": "Between Two Empires"
+ },
+ "subtitle": {
+  "en": "Indibilis and Mandonius, the Ilergete brothers between Carthage and Rome, 218–205 BC"
+ },
+ "start": -218,
+ "end": -205,
+ "app_subtitle": "Indibilis and Mandonius, the Ilergete brothers between Carthage and Rome, 218 – 205 BC",
+ "sources": [
+  "Livy, Ab Urbe Condita, books 21–29",
+  "Polybius, The Histories, books 3, 10 and 11",
+  "Appian, The Wars in Spain (Iberike)",
+  "Richardson, J. S., Hispaniae: Spain and the Development of Roman Imperialism, 218–82 BC (1986)",
+  "Lazenby, J. F., Hannibal's War: A Military History of the Second Punic War (1978)",
+  "Scullard, H. H., Scipio Africanus: Soldier and Politician (1970)",
+  "Hoyos, D. (ed.), A Companion to the Punic Wars (2011)",
+  "Curchin, L. A., Roman Spain: Conquest and Assimilation (1991)",
+  "Real Academia de la Historia, Diccionario Biográfico Español: Indíbil; Mandonio"
+ ],
+ "links": {}
+}
