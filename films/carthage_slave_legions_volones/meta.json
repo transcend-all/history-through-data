@@ -1,0 +1,25 @@
+{
+ "slug": "volones",
+ "title": {
+  "en": "Volones"
+ },
+ "subtitle": {
+  "en": "Rome's slave legions against Hannibal, 216–212 BC"
+ },
+ "start": -216,
+ "end": -212,
+ "app_subtitle": "Rome's slave legions against Hannibal, 216 – 212 BC",
+ "sources": [
+  "Livy, Ab Urbe Condita, books 22–25",
+  "Polybius, The Histories, books 3, 7 and 8",
+  "Plutarch, Life of Marcellus",
+  "Valerius Maximus, Memorable Deeds and Sayings",
+  "Adrian Goldsworthy, The Fall of Carthage (2000)",
+  "Dexter Hoyos (ed.), A Companion to the Punic Wars (2011)",
+  "Michael P. Fronda, Between Rome and Carthage: Southern Italy during the Second Punic War (2010)",
+  "J. F. Lazenby, Hannibal's War (1978)",
+  "Richard Miles, Carthage Must Be Destroyed (2010)",
+  "Pleiades gazetteer of ancient places"
+ ],
+ "links": {}
+}
