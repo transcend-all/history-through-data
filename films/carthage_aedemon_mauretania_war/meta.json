@@ -1,0 +1,24 @@
+{
+ "slug": "the-purple-cloak",
+ "title": {
+  "en": "The Purple Cloak"
+ },
+ "subtitle": {
+  "en": "Caligula, Aedemon and Rome's conquest of Mauretania, 40–46"
+ },
+ "start": 40,
+ "end": 46,
+ "app_subtitle": "Caligula, Aedemon and Rome's conquest of Mauretania, 40 – 46",
+ "sources": [
+  "Pliny the Elder, Natural History, book 5",
+  "Cassius Dio, Roman History, books 59–60",
+  "Suetonius, Life of Caligula 35",
+  "Seneca, On Tranquillity of Mind 11",
+  "Inscription of Marcus Valerius Severus, Volubilis (IAM 2.448 / ILAfr 634)",
+  "Duane W. Roller, The World of Juba II and Kleopatra Selene (Routledge, 2003)",
+  "The Cambridge Ancient History, vol. X: The Augustan Empire (2nd ed., 1996)",
+  "Elizabeth Fentress, \"Romanizing the Berbers\", Past & Present 190 (2006)",
+  "Livius.org, Volubilis and the stela of Marcus Valerius Severus"
+ ],
+ "links": {}
+}
