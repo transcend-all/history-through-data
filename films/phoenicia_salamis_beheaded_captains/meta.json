@@ -1,0 +1,25 @@
+{
+ "slug": "the-kings-captains",
+ "title": {
+  "en": "The King's Captains"
+ },
+ "subtitle": {
+  "en": "Xerxes, the Phoenician fleet and the battle for the Aegean, 481–479 BC"
+ },
+ "start": -481,
+ "end": -479,
+ "app_subtitle": "Xerxes, the Phoenician fleet and the battle for the Aegean, 481 – 479 BC",
+ "sources": [
+  "Herodotus, Histories, books 7–9",
+  "Aeschylus, The Persians (472 BC)",
+  "Diodorus Siculus, Library of History, book 11",
+  "Plutarch, Life of Themistocles",
+  "J. F. Lazenby, The Defence of Greece, 490–479 BC (1993)",
+  "Peter Green, The Greco-Persian Wars (1996)",
+  "H. T. Wallinga, Xerxes' Greek Adventure: The Naval Perspective (2005)",
+  "Barry Strauss, The Battle of Salamis (2004)",
+  "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002)",
+  "Josette Elayi, The History of Phoenicia (2018)"
+ ],
+ "links": {}
+}
