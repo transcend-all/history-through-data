@@ -1,0 +1,25 @@
+{
+ "slug": "fourteen-thousand-talents",
+ "title": {
+  "en": "Fourteen Thousand Talents"
+ },
+ "subtitle": {
+  "en": "Carthage's war debt to Rome, 241–151 BC"
+ },
+ "start": -241,
+ "end": -151,
+ "app_subtitle": "Carthage's war debt to Rome, 241 – 151 BC",
+ "sources": [
+  "Polybius, The Histories (books 1, 3, 15, 31, 36)",
+  "Livy, History of Rome (books 21–42; on the offer of 191 BC, 36.4)",
+  "Appian, The Punic Wars",
+  "Dexter Hoyos, Hannibal's Dynasty (Routledge, 2003)",
+  "Dexter Hoyos (ed.), A Companion to the Punic Wars (Wiley-Blackwell, 2011)",
+  "Richard Miles, Carthage Must Be Destroyed (Allen Lane, 2010)",
+  "Adrian Goldsworthy, The Fall of Carthage (Cassell, 2000)",
+  "Serge Lancel, Carthage: A History (Blackwell, 1995)",
+  "Brian Caven, The Punic Wars (Weidenfeld & Nicolson, 1980)",
+  "Livius.org, articles on the Punic Wars and the Numidian–Carthaginian war"
+ ],
+ "links": {}
+}
