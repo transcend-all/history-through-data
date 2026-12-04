@@ -1,0 +1,26 @@
+{
+ "slug": "the-lacinian-bronze",
+ "title": {
+  "en": "The Lacinian Bronze"
+ },
+ "subtitle": {
+  "en": "Hannibal's historians and Carthage's side of the war, 218–183 BC"
+ },
+ "start": -218,
+ "end": -183,
+ "app_subtitle": "Hannibal's historians and Carthage's side of the war, 218 – 183 BC",
+ "sources": [
+  "Polybius, The Histories, Books 3, 7 and 15 (trans. W. R. Paton, Loeb Classical Library)",
+  "Livy, History of Rome, Books 21–30 and 33–39",
+  "Cornelius Nepos, Life of Hannibal",
+  "Cicero, On Divination 1.49 (Silenus on Hannibal's dream)",
+  "F. Jacoby, Die Fragmente der griechischen Historiker, nos. 175 (Silenus) and 176 (Sosylus)",
+  "U. Wilcken, 'Ein Sosylos-Fragment in der Würzburger Papyrussammlung', Hermes 41 (1906)",
+  "F. W. Walbank, A Historical Commentary on Polybius, vol. 1 (Oxford, 1957)",
+  "Eve MacDonald, Hannibal: A Hellenistic Life (Yale University Press, 2015)",
+  "Richard Miles, Carthage Must Be Destroyed (2010)",
+  "Dexter Hoyos, Hannibal's Dynasty (2003)",
+  "Serge Lancel, Hannibal (1995)"
+ ],
+ "links": {}
+}
