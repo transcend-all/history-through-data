@@ -1,0 +1,26 @@
+{
+ "slug": "the-last-stalk",
+ "title": {
+  "en": "The Last Stalk"
+ },
+ "subtitle": {
+  "en": "Silphium, Cyrene's miracle herb, and the smugglers of Charax, 322 BC – AD 68"
+ },
+ "start": -322,
+ "end": 68,
+ "app_subtitle": "Silphium, Cyrene's miracle herb, and the smugglers of Charax, 322 BC – AD 68",
+ "sources": [
+  "Strabo, Geography, Book 17 (3.20–22), trans. H. L. Jones (Loeb Classical Library)",
+  "Pliny the Elder, Natural History, Book 19 (38–46) and Book 22, trans. H. Rackham (Loeb Classical Library)",
+  "Theophrastus, Enquiry into Plants, Book 6.3, trans. A. Hort (Loeb Classical Library)",
+  "Herodotus, Histories, Book 4 (150–205)",
+  "André Laronde, Cyrène et la Libye hellénistique (CNRS, 1987)",
+  "Suzanne Amigues, \"Le silphium – état de la question\", Journal des Savants (2004)",
+  "Kenneth Parejko, \"Pliny the Elder's Silphium: First Recorded Species Extinction\", Conservation Biology 17 (2003)",
+  "Paul Pollaro and Paul Robertson, \"Reassessing the Role of Anthropogenic Climate Change in the Extinction of Silphium\", Frontiers in Conservation Science (2022)",
+  "Mahmut Miski, \"Next Chapter in the Legend of Silphion\", Plants 10 (2021)",
+  "Richard Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000) and the Pleiades gazetteer",
+  "Richard Miles, Carthage Must Be Destroyed (2010)"
+ ],
+ "links": {}
+}
