@@ -1,0 +1,25 @@
+{
+ "slug": "stolen-twice",
+ "title": {
+  "en": "Stolen Twice"
+ },
+ "subtitle": {
+  "en": "Sicily's Greek masterpieces, from Carthage to Verres, 409–70 BC"
+ },
+ "start": -409,
+ "end": -70,
+ "app_subtitle": "The Greek masterpieces of Sicily, from Carthage's plunder to Verres, 409 – 70 BC",
+ "sources": [
+  "Cicero, Against Verres (In Verrem), second action, books 2 and 4",
+  "Diodorus Siculus, Library of History, books 13–14",
+  "Polybius, Histories, books 1, 12 and 38–39",
+  "Livy, History of Rome, books 25–26",
+  "Pliny the Elder, Natural History, book 34",
+  "Margaret M. Miles, Art as Plunder: The Ancient Origins of Debate about Cultural Property (Cambridge, 2008)",
+  "Richard Miles, Carthage Must Be Destroyed (Allen Lane, 2010)",
+  "M. I. Finley, Ancient Sicily (Chatto & Windus, rev. ed. 1979)",
+  "Dexter Hoyos (ed.), A Companion to the Punic Wars (Wiley-Blackwell, 2011)",
+  "Perseus Digital Library, Tufts University (texts of Cicero, Diodorus, Polybius and Livy)"
+ ],
+ "links": {}
+}
