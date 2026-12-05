@@ -1,0 +1,26 @@
+{
+ "slug": "fossa-regia",
+ "title": {
+  "en": "Fossa Regia"
+ },
+ "subtitle": {
+  "en": "Rome's African frontier from Zama to Vespasian, 201 BC–AD 74"
+ },
+ "start": -201,
+ "end": 74,
+ "app_subtitle": "Rome's African frontier from Zama to Vespasian, 201 BC–AD 74",
+ "sources": [
+  "Appian, Roman History: The Punic Wars (Libyca)",
+  "Polybius, Histories, books 15, 31 and 36",
+  "Livy, History of Rome, books 30–42",
+  "Sallust, The Jugurthine War",
+  "Pliny the Elder, Natural History, book 5",
+  "Tacitus, Annals, books 2–4",
+  "Richard Miles, Carthage Must Be Destroyed (2010)",
+  "Dexter Hoyos, The Carthaginians (2010) and Mastering the West (2015)",
+  "Naïdé Ferchiou, 'Fossa Regia', Encyclopédie berbère (1998)",
+  "Ali Chérif and Riadh Smari, on mapping the Fossa Regia (Scuola archeologica di Cartagine, 2024)",
+  "Pleiades gazetteer of ancient places: Fossa Regia"
+ ],
+ "links": {}
+}
