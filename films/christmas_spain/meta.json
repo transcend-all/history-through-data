@@ -1,0 +1,27 @@
+{
+ "slug": "feliz-navidad",
+ "title": {
+  "en": "Feliz Navidad"
+ },
+ "subtitle": {
+  "en": "Spain's Christmas, from the first nativity scenes to the Three Kings, 1200–2026"
+ },
+ "start": 1200,
+ "end": 2026,
+ "app_subtitle": "Spain's Christmas, from the first nativity scenes to the Three Kings, 1200 – 2026",
+ "sources": [
+  "Thomas J. Talley, The Origins of the Liturgical Year (1986)",
+  "Andrew McGowan, 'How December 25 Became Christmas', Biblical Archaeology Review (2002)",
+  "Patrimonio Nacional, El Belén del Príncipe (Palacio Real de Madrid)",
+  "Museo Salzillo, Murcia: the Belén de Salzillo",
+  "Sociedad Estatal Loterías y Apuestas del Estado: Historia de la Lotería de Navidad",
+  "Boletín Oficial del Estado: declaration of Alcoy's Cabalgata de Reyes",
+  "Consejo Regulador de las IGP Jijona y Turrón de Alicante; European Commission eAmbrosia register",
+  "Labayru Fundazioa and Eusko Ikaskuntza: studies of the Olentzero",
+  "UNESCO Intangible Cultural Heritage: the Song of the Sibyl of Mallorca (2010)",
+  "Junta de Andalucía, Decree 503/2015: La Zambomba de Jerez y Arcos",
+  "Ajuntament de Barcelona, Cultura Popular: the caganer and the Fira de Santa Llúcia",
+  "Real Academia de la Historia, Diccionario Biográfico Español"
+ ],
+ "links": {}
+}
