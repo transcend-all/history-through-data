@@ -1,0 +1,25 @@
+{
+ "slug": "a-house-divided",
+ "title": {
+  "en": "A House Divided"
+ },
+ "subtitle": {
+  "en": "Lincoln, the Election of 1860 and the Road to Secession, 1854–1861"
+ },
+ "start": 1854,
+ "end": 1861,
+ "app_subtitle": "Lincoln, the four-way election of 1860 and the road to secession, 1854 – 1861",
+ "sources": [
+  "James M. McPherson, Battle Cry of Freedom: The Civil War Era (1988)",
+  "David M. Potter, The Impending Crisis, 1848–1861 (1976)",
+  "Eric Foner, Free Soil, Free Labor, Free Men: The Ideology of the Republican Party (1970)",
+  "Michael F. Holt, The Election of 1860: A Campaign Fraught with Consequences (2017)",
+  "Don E. Fehrenbacher, The Dred Scott Case: Its Significance in American Law and Politics (1978)",
+  "Nicole Etcheson, Bleeding Kansas: Contested Liberty in the Civil War Era (2004)",
+  "William W. Freehling, The Road to Disunion, vol. 2: Secessionists Triumphant (2007)",
+  "U.S. National Archives, Electoral College results, 1852–1860",
+  "The American Presidency Project, UC Santa Barbara: election statistics, 1856 and 1860",
+  "Library of Congress, Abraham Lincoln Papers"
+ ],
+ "links": {}
+}
