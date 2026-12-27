@@ -1,0 +1,25 @@
+{
+ "slug": "the-poison-king",
+ "title": {
+  "en": "The Poison King"
+ },
+ "subtitle": {
+  "en": "Mithridates of Pontus and his wars with Rome, 120–63 BC"
+ },
+ "start": -120,
+ "end": -63,
+ "app_subtitle": "Mithridates of Pontus and his wars with Rome, 120 – 63 BC",
+ "sources": [
+  "Appian, The Mithridatic Wars",
+  "Plutarch, Lives of Sulla, Lucullus and Pompey",
+  "Memnon of Heraclea, History of Heraclea (in Photius)",
+  "Cassius Dio, Roman History, books 36–37",
+  "Strabo, Geography, books 11–12",
+  "Adrienne Mayor, The Poison King: The Life and Legend of Mithradates, Rome's Deadliest Enemy (2010)",
+  "B. C. McGing, The Foreign Policy of Mithridates VI Eupator, King of Pontus (1986)",
+  "A. N. Sherwin-White, Roman Foreign Policy in the East, 168 B.C. to A.D. 1 (1984)",
+  "The Cambridge Ancient History, vol. IX: The Last Age of the Roman Republic (2nd ed., 1994)",
+  "Livius.org, ancient sources in translation"
+ ],
+ "links": {}
+}
