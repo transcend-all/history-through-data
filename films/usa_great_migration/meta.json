@@ -1,0 +1,26 @@
+{
+ "slug": "northbound",
+ "title": {
+  "en": "Northbound"
+ },
+ "subtitle": {
+  "en": "The Great Migration and the remaking of Black America, 1910–1970"
+ },
+ "start": 1910,
+ "end": 1970,
+ "app_subtitle": "The Great Migration and the remaking of Black America, 1910 – 1970",
+ "sources": [
+  "Isabel Wilkerson, The Warmth of Other Suns: The Epic Story of America's Great Migration (2010)",
+  "James N. Gregory, The Southern Diaspora: How the Great Migrations of Black and White Southerners Transformed America (2005)",
+  "James N. Gregory, America's Great Migrations Project, University of Washington",
+  "U.S. Census Bureau, decennial censuses 1910–1970 and 'The Great Migration, 1910 to 1970'",
+  "Hope T. Eldridge and Dorothy S. Thomas, Population Redistribution and Economic Growth, United States, 1870–1950, vol. 3 (1964)",
+  "James R. Grossman, Land of Hope: Chicago, Black Southerners, and the Great Migration (1989)",
+  "Chicago Commission on Race Relations, The Negro in Chicago: A Study of Race Relations and a Race Riot (1922)",
+  "St. Clair Drake and Horace R. Cayton, Black Metropolis: A Study of Negro Life in a Northern City (1945)",
+  "Nicholas Lemann, The Promised Land: The Great Black Migration and How It Changed America (1991)",
+  "Thomas J. Sugrue, The Origins of the Urban Crisis: Race and Inequality in Postwar Detroit (1996)",
+  "Gilbert Osofsky, Harlem: The Making of a Ghetto, 1890–1930 (1966)"
+ ],
+ "links": {}
+}
