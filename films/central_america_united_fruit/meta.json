@@ -1,0 +1,25 @@
+{
+ "slug": "el-pulpo",
+ "title": {
+  "en": "El Pulpo"
+ },
+ "subtitle": {
+  "en": "Banana republics: how the United Fruit Company came to run Central America, 1871–1954"
+ },
+ "start": 1871,
+ "end": 1954,
+ "app_subtitle": "How the United Fruit Company came to run Central America, 1871 – 1954",
+ "sources": [
+  "Stephen Kinzer and Stephen Schlesinger, Bitter Fruit: The Story of the American Coup in Guatemala (1982)",
+  "Piero Gleijeses, Shattered Hope: The Guatemalan Revolution and the United States, 1944–1954 (1991)",
+  "Peter Chapman, Bananas: How the United Fruit Company Shaped the World (2007)",
+  "Rich Cohen, The Fish That Ate the Whale: The Life and Times of America's Banana King (2012)",
+  "Lester D. Langley and Thomas Schoonover, The Banana Men: American Mercenaries and Entrepreneurs in Central America, 1880–1930 (1995)",
+  "Marcelo Bucheli, Bananas and Business: The United Fruit Company in Colombia, 1899–2000 (2005)",
+  "Watt Stewart, Keith and Costa Rica: A Biographical Study of Minor Cooper Keith (1964)",
+  "Walter LaFeber, Inevitable Revolutions: The United States in Central America (1983)",
+  "Nick Cullather, Secret History: The CIA's Classified Account of Its Operations in Guatemala, 1952–1954 (1999)",
+  "US Department of State, Foreign Relations of the United States, 1952–1954, Guatemala"
+ ],
+ "links": {}
+}
