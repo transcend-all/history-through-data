@@ -1,0 +1,25 @@
+{
+ "slug": "this-is-the-place",
+ "title": {
+  "en": "This Is the Place"
+ },
+ "subtitle": {
+  "en": "The Mormon Exodus, from Carthage Jail to Utah Statehood, 1830–1896"
+ },
+ "start": 1830,
+ "end": 1896,
+ "app_subtitle": "The Mormon exodus, from Carthage jail to Utah statehood, 1830 – 1896",
+ "sources": [
+  "Leonard J. Arrington, Great Basin Kingdom: An Economic History of the Latter-day Saints, 1830–1900 (1958)",
+  "Leonard J. Arrington and Davis Bitton, The Mormon Experience: A History of the Latter-day Saints (1979)",
+  "Richard L. Bushman, Joseph Smith: Rough Stone Rolling (2005)",
+  "John G. Turner, Brigham Young: Pioneer Prophet (2012)",
+  "Juanita Brooks, The Mountain Meadows Massacre (1950)",
+  "Ronald W. Walker, Richard E. Turley and Glen M. Leonard, Massacre at Mountain Meadows (2008)",
+  "Sarah Barringer Gordon, The Mormon Question: Polygamy and Constitutional Conflict in Nineteenth-Century America (2002)",
+  "Edward Leo Lyman, Political Deliverance: The Mormon Quest for Utah Statehood (1986)",
+  "National Park Service, Mormon Pioneer National Historic Trail",
+  "Utah Division of State History, Utah History Encyclopedia"
+ ],
+ "links": {}
+}
