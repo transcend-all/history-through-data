@@ -1,0 +1,25 @@
+{
+ "slug": "bellum-servile",
+ "title": {
+  "en": "Bellum Servile"
+ },
+ "subtitle": {
+  "en": "Spartacus and Rome's slave wars, 135–71 BC"
+ },
+ "start": -135,
+ "end": -71,
+ "app_subtitle": "Spartacus and Rome's slave wars, from Sicily's slave kings to the Appian Way, 135 – 71 BC",
+ "sources": [
+  "Diodorus Siculus, Library of History, books 34/35 and 36 (the Sicilian slave wars)",
+  "Plutarch, Life of Crassus 8–11",
+  "Appian, The Civil Wars 1.116–120",
+  "Florus, Epitome 2.7–8; Orosius, Histories against the Pagans 5.6–9, 5.24; Livy, Periochae 56–59, 95–97",
+  "Brent D. Shaw, Spartacus and the Slave Wars: A Brief History with Documents (2001)",
+  "Keith R. Bradley, Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C. (1989)",
+  "Barry Strauss, The Spartacus War (2009)",
+  "Theresa Urbainczyk, Slave Revolts in Antiquity (2008)",
+  "Peter Green, 'The First Sicilian Slave War', Past & Present 20 (1961)",
+  "P. Visonà et al., the Dossone della Melìa excavations (Foundation for Calabrian Archaeology, 2024)"
+ ],
+ "links": {}
+}
