@@ -1,0 +1,25 @@
+{
+ "slug": "alesia",
+ "title": {
+  "en": "Alesia"
+ },
+ "subtitle": {
+  "en": "Caesar, Vercingetorix and the conquest of Gaul, 58–50 BC"
+ },
+ "start": -58,
+ "end": -50,
+ "app_subtitle": "Caesar, Vercingetorix and the conquest of Gaul, 58 – 50 BC",
+ "sources": [
+  "Julius Caesar, Commentarii de Bello Gallico, with Book 8 by Aulus Hirtius",
+  "Plutarch, Life of Caesar; Cassius Dio, Roman History, books 38–40",
+  "Napoléon III, Histoire de Jules César (1865–1866), with Eugène Stoffel's excavations at Alise-Sainte-Reine",
+  "Michel Reddé and Siegmar von Schnurbein (eds.), Alésia: fouilles et recherches franco-allemandes sur les travaux militaires romains autour du Mont-Auxois, 1991–1997 (2001)",
+  "Michel Reddé, Alésia: l'archéologie face à l'imaginaire (2003)",
+  "Christian Goudineau, César et la Gaule (1990)",
+  "Adrian Goldsworthy, Caesar: Life of a Colossus (2006)",
+  "Kurt A. Raaflaub (ed.), The Landmark Julius Caesar (2017)",
+  "Jean-Pierre Girault, excavations at the Fontaine de Loulié, Puy d'Issolud (Uxellodunum), 1997–2005",
+  "MuséoParc Alésia, Alise-Sainte-Reine"
+ ],
+ "links": {}
+}
